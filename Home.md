@@ -2,7 +2,6 @@ Equipe:
 * Daniel - analista
 * Higor - analista
 * Adriano - desenvolvedor
-* Michael - desenvolvedor
 Cliente:
 Fornecedor:
 Usuário:
